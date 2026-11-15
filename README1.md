@@ -17,6 +17,8 @@
 - [free-books](https://github.com/JavaInterviewHub/free-books)
 
 #### 网站
+- [朱雀 AI 检测助手](https://matrix.tencent.com/ai-detect/)
+- [AI橡皮擦](https://paper.ai-or.com/)
 - [AI导航](https://www.iconb.cn/)
 - [AIHot](https://aihot.news/)
 
